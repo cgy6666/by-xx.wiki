@@ -1,1 +1,1 @@
-![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4zonribBTbCvMH8VFOibCG6HEcMV13PTyyhdVIlhOP3Vvw/0)
+![校徽](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4zonribBTbCvMH8VFOibCG6HEcMV13PTyyhdVIlhOP3Vvw/0)
